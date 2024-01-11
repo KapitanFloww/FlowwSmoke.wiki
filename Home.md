@@ -5,3 +5,5 @@ Welcome to the FlowwSmoke wiki!
 * [Setup Configuration](Configuration)
 * Using the Plugin
 
+Note: This wiki is currently work-in-progress! 🏗️
+
