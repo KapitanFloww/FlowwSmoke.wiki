@@ -1,6 +1,6 @@
 Welcome to the FlowwSmoke wiki!
 
-# Contents:
+**Contents:**
 * Installing the Plugin
 * Setup Configuration
 * Using the Plugin
