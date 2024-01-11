@@ -1,7 +1,7 @@
 Welcome to the FlowwSmoke wiki!
 
 **Contents:**
-* [Installing the Plugin](https://github.com/KapitanFloww/FlowwSmoke/wiki/Installing-the-Plugin)
+* [Installing the Plugin](Installation)
 * Setup Configuration
 * Using the Plugin
 
